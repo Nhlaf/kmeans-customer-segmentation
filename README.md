@@ -1,5 +1,16 @@
 # Customer Segmentation Using K-Means
 
+## Visual results
+
+### Customer clusters
+
+![Customer segmentation plot](outputs/customer_clusters.png)
+
+### Elbow method
+
+![Elbow method plot](outputs/elbow_method.png)
+
+
 ## Project Overview
 
 This project applies unsupervised machine learning to segment customers based on their annual income and spending scores.
